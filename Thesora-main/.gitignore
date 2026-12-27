@@ -1,0 +1,49 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets and local settings (no API keys in the repo)
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Runtime data: uploads and indexes are never committed
+data/uploads/
+data/index/
+faiss_index/
+indexes/
+vectorstore/
+chroma_db/
+
+# Local models and caches
+models/
+*.gguf
+.cache/
+
+# Generated evaluation outputs
+data/eval/results.json
+data/eval/verify_results.json
+
+# v2 patch output
+dist/
+data/eval/stress_results.json

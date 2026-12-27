@@ -1,0 +1,162 @@
+[
+ {
+  "question": "What is omni-moderation-latest used for?",
+  "kind": "exact",
+  "doc": "Ai2 Scholar QA.pdf",
+  "evidence": [
+   "omni-moderation-latest"
+  ]
+ },
+ {
+  "question": "What is the Logic Fidelity Score?",
+  "kind": "exact",
+  "doc": "DeepEra.pdf",
+  "evidence": [
+   "Logic Fidelity Score"
+  ]
+ },
+ {
+  "question": "What value of K is used in Reciprocal Rank Fusion?",
+  "kind": "exact",
+  "doc": "HySEMRAG.pdf",
+  "evidence": [
+   "K=60"
+  ]
+ },
+ {
+  "question": "What is ScholarQABench?",
+  "kind": "exact",
+  "doc": "Open Scholar.pdf",
+  "evidence": [
+   "ScholarQABench, the first large-scale"
+  ]
+ },
+ {
+  "question": "What is text-embedding-ada-002 used for in PaperQA?",
+  "kind": "exact",
+  "doc": "PaperQA.pdf",
+  "evidence": [
+   "text-embedding-ada-002"
+  ]
+ },
+ {
+  "question": "What is rerank-english-v3.0 used for?",
+  "kind": "exact",
+  "doc": "Agentic Hybrid RAG.pdf",
+  "evidence": [
+   "rerank-english-v3.0"
+  ]
+ },
+ {
+  "question": "What is the SciRAG-SSLI dataset?",
+  "kind": "exact",
+  "doc": "DeepEra.pdf",
+  "evidence": [
+   "SciRAG-SSLI"
+  ]
+ },
+ {
+  "question": "What nDCG@10 does mxbai-rerank-large-v1 achieve?",
+  "kind": "exact",
+  "doc": "Ai2 Scholar QA.pdf",
+  "evidence": [
+   "0.927"
+  ]
+ },
+ {
+  "question": "What is LitQA?",
+  "kind": "exact",
+  "doc": "PaperQA.pdf",
+  "evidence": [
+   "LitQA dataset consists of 50 multiple-choice questions"
+  ]
+ },
+ {
+  "question": "What is Qwen3-32B used for in HySemRAG?",
+  "kind": "exact",
+  "doc": "HySEMRAG.pdf",
+  "evidence": [
+   "Qwen3-32B"
+  ]
+ },
+ {
+  "question": "Which model screens user queries for harmful content in Ai2 Scholar QA?",
+  "kind": "paraphrase",
+  "doc": "Ai2 Scholar QA.pdf",
+  "evidence": [
+   "omni-moderation-latest"
+  ]
+ },
+ {
+  "question": "By how much does the small open model beat GPT-4o on multi-paper synthesis?",
+  "kind": "paraphrase",
+  "doc": "Open Scholar.pdf",
+  "evidence": [
+   "outperforms GPT-4o by 6.1%"
+  ]
+ },
+ {
+  "question": "How large is the collection of papers OpenScholar retrieves from?",
+  "kind": "paraphrase",
+  "doc": "Open Scholar.pdf",
+  "evidence": [
+   "45 million"
+  ]
+ },
+ {
+  "question": "How often did experts prefer the system's answers over expert-written ones?",
+  "kind": "paraphrase",
+  "doc": "Open Scholar.pdf",
+  "evidence": [
+   "51% and 70%"
+  ]
+ },
+ {
+  "question": "How expensive is it for PaperQA to answer one question?",
+  "kind": "paraphrase",
+  "doc": "PaperQA.pdf",
+  "evidence": [
+   "cost per question of $0.18"
+  ]
+ },
+ {
+  "question": "Which illness and pollutant did HySemRAG apply its framework to?",
+  "kind": "paraphrase",
+  "doc": "HySEMRAG.pdf",
+  "evidence": [
+   "ozone exposure and cardiovascular disease"
+  ]
+ },
+ {
+  "question": "How many human-labelled preference pairs were used to fine-tune the answer generator?",
+  "kind": "paraphrase",
+  "doc": "Agentic Hybrid RAG.pdf",
+  "evidence": [
+   "15 high-quality"
+  ]
+ },
+ {
+  "question": "How long does one query take on an ordinary computer in the agentic framework?",
+  "kind": "paraphrase",
+  "doc": "Agentic Hybrid RAG.pdf",
+  "evidence": [
+   "approximately 2 minutes per query"
+  ]
+ },
+ {
+  "question": "How many passages does DeepEra keep for answer generation?",
+  "kind": "paraphrase",
+  "doc": "DeepEra.pdf",
+  "evidence": [
+   "passages selected for generation"
+  ]
+ },
+ {
+  "question": "How long does Ai2 Scholar QA take to produce a full report?",
+  "kind": "paraphrase",
+  "doc": "Ai2 Scholar QA.pdf",
+  "evidence": [
+   "2.5 minutes"
+  ]
+ }
+]

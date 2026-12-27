@@ -1,0 +1,12 @@
+[server]
+maxUploadSize = 15  # MB per file; matches MAX_UPLOAD_MB in app/config.py
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#3446A6"
